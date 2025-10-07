@@ -1,0 +1,24 @@
+{ 
+  signal:
+  [
+    ['MeasCMD',
+      {name:'SCL',   wave: 'hNn.......Nn.......Nn.......Nn.......hu'},
+      {name:'SDA',   wave: 'pl1..0...x10101.0.x0.1.0.1.x0.......x1u'},
+      {name:"Block", wave: '93.......73.......73.......73.......79u', data:"S 0x70(0111000B) ACK 0xAC(10101100B) ACK 0x33(00110011B) ACK 0x00(00000000B) ACK P"},
+      {name:"User",  wave: 'z.5.......z............................', data:"wait_80ms_for_measurement."},
+    ],
+    
+    ['ReadCMD',
+      ['Line1',
+        {name:'SCL',   wave: 'hNn.......Nn.......Nn.......Nn.......'},
+        {name:'SDA',   wave: 'pl1..0..1x22222222x22222222x22222222x', data:"Busy MOD MOD CRC Cali CMP NA NA"},
+        {name:'Block', wave: '93.......77.......37.......37.......3', data:"S 0x71(0111001B) ACK STATE ACK DATA0_Humidity[39:32] ACK DATA1_Humidity[31:24] ACK P"},
+      ],
+      ['Line2',
+        {name:'SCL',   wave: 'Nn.......Nn.......Nn.......Nn.......hu'},
+        {name:'SDA',   wave: '22222222x22222222x22222222x2222222201u'},
+        {name:'Block', wave: '7.......37.......37.......37.......39u', data:"DATA2_Humidity[23:20]+Temper[19:16] ACK DATA3_Temper[15:8] ACK DATA4_Temper[7:0] ACK CRC NACK P"},
+      ],
+    ],
+  ],
+}
