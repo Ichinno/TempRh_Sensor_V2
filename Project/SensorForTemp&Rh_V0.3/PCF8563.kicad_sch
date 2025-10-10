@@ -1,0 +1,14 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "8130a0a8-e278-40c2-bf56-b389cfb3d33b")
+	(paper "A4")
+	(title_block
+		(title "RTC")
+		(date "2025-10-10")
+		(rev "Yaohui")
+		(company "Zhaohui")
+	)
+	(lib_symbols)
+)

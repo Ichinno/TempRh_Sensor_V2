@@ -1,0 +1,14 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "8d640653-4189-43c2-bd45-46adb243a128")
+	(paper "A4")
+	(title_block
+		(title "Button Cell")
+		(date "2025-10-10")
+		(rev "Yaohui")
+		(company "Zhaohui")
+	)
+	(lib_symbols)
+)

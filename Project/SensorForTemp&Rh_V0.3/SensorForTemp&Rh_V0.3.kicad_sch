@@ -1,0 +1,180 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "a2a21afc-c5f8-4e22-9f15-0d07b37f74b9")
+	(paper "A5")
+	(title_block
+		(title "ROOT")
+		(date "2025-10-10")
+		(rev "Yaohui")
+		(company "Zhaohui")
+	)
+	(lib_symbols)
+	(text "Wireless Temperature&Humidity Sensor (TLSR8258 Scheme)"
+		(exclude_from_sim no)
+		(at 12.7 19.05 0)
+		(effects
+			(font
+				(face "Tahoma")
+				(size 3.81 3.81)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "47690272-0ce5-4298-a6ea-402050904dad")
+	)
+	(sheet
+		(at 19.05 44.45)
+		(size 31.75 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "69e70a16-2c45-4521-b94e-07c415c58cfb")
+		(property "Sheetname" "Block Diagram"
+			(at 19.05 43.7384 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Block_Diagram.kicad_sch"
+			(at 19.05 57.7346 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SensorForTemp&Rh_V0.3"
+				(path "/a2a21afc-c5f8-4e22-9f15-0d07b37f74b9"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 19.05 25.4)
+		(size 31.75 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "81faab6f-f265-46e3-ac16-73b5a34275ba")
+		(property "Sheetname" "History"
+			(at 19.05 24.6884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "History.kicad_sch"
+			(at 19.05 38.6846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SensorForTemp&Rh_V0.3"
+				(path "/a2a21afc-c5f8-4e22-9f15-0d07b37f74b9"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 19.05 63.5)
+		(size 31.75 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "f0bc4385-1d2c-4d2b-837a-dc4424870427")
+		(property "Sheetname" "Schematic"
+			(at 19.05 62.7884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Schematic.kicad_sch"
+			(at 19.05 76.7846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SensorForTemp&Rh_V0.3"
+				(path "/a2a21afc-c5f8-4e22-9f15-0d07b37f74b9"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+	(embedded_files
+		(file
+			(name "m1.kicad_wks")
+			(type worksheet)
+			(data |KLUv/WAuCu0VAKZfYyDwWDfQsSyzrNcG0u6wsLMVNnpyVPq9PMszNQs8g/P2qVkAUwBeAD5a8kHP
+				I/7HX4kf9Ll50ibvJ9ux8x4XDRm9ZoM+vCYnr2jILtqeuqM/+RcAgICgJL2P5rWwOtYNvSOWVmf8
+				NjvpH4NGKcXqrE3iO8peKgACgpHI1AkteEWFWW26oWrW8/u+SbEC4EnsoZ3VHuHSolb/yf/7bGJZ
+				7ZmhThkk71svPWcnMwZf7NnTEoFY/NrFv98O+g5JEs62rX7SxxGDtWuHpCOwnpT2Z/sjy+q33x2E
+				GRxWg7Cz+u2Ysaezl9Zy4SybxVMXE4r4a0TtNNyl5BdNszpCL0QvJqVUOsyF03QcW6OLqAjZlfWk
+				dHElWqGtOG9zdLgMBtOpCM3wt46cMyr7kw42ynN/RAoFAYGhJmq2wCqGqAuMJurEKvUo3ARF2nLE
+				jRK/Nq+MvG8l7eHdWO2g9dRZE5eidq0XXXAom2VSaSgg3mbxOA6C0TTsQkw2CifpHvcBXtH+bcU1
+				KSfxOk/861VaaRiAhaABRYaYmRIpSJIUOnBEpOaoG9xMS3zk938MWTIiMqfuierGRIg1vClkNdxU
+				MEBgiXFeZGVejUxfSIYD1C1C5EQNG2j6fCWQlZo0gltA8zHxBrnB5kHgCejiciBOF2AW2/OTJxSd
+				zevIQbfhz3flD5LwqQzuKUShJrC0XQDIR0Do091ZLjxnWzlM0YGDOj/144TFinhUFMCEytMEVDtJ
+				NRTLxlEH8YP+KxFi0WIOmrGn7FkNI/TE5ItORWsa8thTrqOocfTU1B8KBLRnaQ+KFbxyEgf89l2u
+				w1YAySKs0aLjX3tlvqWGS3txYARUJKcHNiHhAh42zJ9uUuc0sGyLHuavBg0HHGbRaLmzRTcprU7K
+				xYgQOfMj9hK12tR8TTvr3/BcRG1krgHpGPQq|
+			)
+			(checksum "3DFF5FE9ADF804BA76A0564AAAB66A76")
+		)
+	)
+)

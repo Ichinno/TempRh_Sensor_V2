@@ -1,0 +1,14 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "0a004666-5d37-4607-8395-df1a67b3e6ab")
+	(paper "A4")
+	(title_block
+		(title "NOR Flash")
+		(date "2025-10-10")
+		(rev "Yaohui")
+		(company "Zhaohui")
+	)
+	(lib_symbols)
+)

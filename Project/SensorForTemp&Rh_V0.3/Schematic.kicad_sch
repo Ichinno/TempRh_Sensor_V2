@@ -1,0 +1,591 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "c7a9ba48-64c0-4b09-a455-72859e61b513")
+	(paper "A5")
+	(title_block
+		(title "MainSch")
+		(date "2025-10-10")
+		(rev "Yaohui")
+		(company "Zhaohui")
+	)
+	(lib_symbols)
+	(text_box "RTC 32.768kHz\nXINBOLE PCF8563DTR"
+		(exclude_from_sim no)
+		(at 31.75 27.94 0)
+		(size 38.1 12.7)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Tahoma")
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+				(color 132 0 0 1)
+			)
+		)
+		(uuid "039723b3-062d-4b25-ab52-0920c345386c")
+	)
+	(text_box "Crystal"
+		(exclude_from_sim no)
+		(at 88.9 38.1 0)
+		(size 12.7 12.7)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Tahoma")
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+				(color 132 0 0 1)
+			)
+		)
+		(uuid "2657391e-9895-49a0-9d9a-34c42b6affd8")
+	)
+	(text_box "DC-DC Inductor"
+		(exclude_from_sim no)
+		(at 88.9 25.4 0)
+		(size 12.7 12.7)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Tahoma")
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+				(color 132 0 0 1)
+			)
+		)
+		(uuid "411eae9a-8a7e-473c-8a9e-f15e0894f471")
+	)
+	(text_box "CR2450 Button Cell"
+		(exclude_from_sim no)
+		(at 76.2 71.12 0)
+		(size 50.8 12.7)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Tahoma")
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+				(color 132 0 0 1)
+			)
+		)
+		(uuid "4fc15b7f-5f17-4dbc-818b-42a08a14a074")
+	)
+	(text_box "Antenna & Matching Network"
+		(exclude_from_sim no)
+		(at 101.6 25.4 0)
+		(size 25.4 19.05)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Tahoma")
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+				(color 132 0 0 1)
+			)
+		)
+		(uuid "515f073f-eb16-4712-a57a-9c68276b7e08")
+	)
+	(text_box "GPIO"
+		(exclude_from_sim no)
+		(at 76.2 50.8 0)
+		(size 12.7 12.7)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Tahoma")
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+				(color 132 0 0 1)
+			)
+		)
+		(uuid "7a2045ff-e8cb-4546-ad37-7cd6d3ff769a")
+	)
+	(text_box "SPI"
+		(exclude_from_sim no)
+		(at 76.2 38.1 0)
+		(size 12.7 12.7)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Tahoma")
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+				(color 132 0 0 1)
+			)
+		)
+		(uuid "b9cad777-ef17-4eeb-a71a-3ac4eb1cf550")
+	)
+	(text_box "Temperature&Humidity Sensor\nASAIR AHT20 "
+		(exclude_from_sim no)
+		(at 31.75 48.26 0)
+		(size 38.1 12.7)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Tahoma")
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+				(color 132 0 0 1)
+			)
+		)
+		(uuid "ba1838d5-bcac-4f7d-8b96-537c0aeed955")
+	)
+	(text_box "32Mbit NOR FLASH 1.65~3.6V"
+		(exclude_from_sim no)
+		(at 133.35 27.94 0)
+		(size 38.1 12.7)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Tahoma")
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+				(color 132 0 0 1)
+			)
+		)
+		(uuid "dc857f2e-c8fc-461a-a8f2-f6a7683b97d1")
+	)
+	(text_box "LCD Screen\nFSTN/Transmissive/Positive\nST7567"
+		(exclude_from_sim no)
+		(at 133.35 48.26 0)
+		(size 38.1 12.7)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Tahoma")
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+				(color 132 0 0 1)
+			)
+		)
+		(uuid "ea11b605-903e-45b9-b1d7-24b2e5634b4d")
+	)
+	(text_box "USB Download"
+		(exclude_from_sim no)
+		(at 88.9 50.8 0)
+		(size 12.7 12.7)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Tahoma")
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+				(color 132 0 0 1)
+			)
+		)
+		(uuid "f2885d05-dd4b-432b-8ac4-cdcb785efafb")
+	)
+	(text_box "RF PWR Supply"
+		(exclude_from_sim no)
+		(at 101.6 44.45 0)
+		(size 25.4 19.05)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Tahoma")
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+				(color 132 0 0 1)
+			)
+		)
+		(uuid "f6fe9613-39e0-4bb9-b3c1-aefda6a50763")
+	)
+	(text_box "IIC"
+		(exclude_from_sim no)
+		(at 76.2 25.4 0)
+		(size 12.7 12.7)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 132 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(face "Tahoma")
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+				(color 132 0 0 1)
+			)
+		)
+		(uuid "fd77b9a3-2d4c-47a9-ba6f-3bb304ae0879")
+	)
+	(sheet
+		(at 133.35 27.94)
+		(size 38.1 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "269b6fd2-8574-43da-b478-71c30d5fee90")
+		(property "Sheetname" "Zetta ZD25WQ32CTIGT"
+			(at 133.35 27.2284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ZD25WQ32CTIGT.kicad_sch"
+			(at 133.35 41.2246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SensorForTemp&Rh_V0.3"
+				(path "/a2a21afc-c5f8-4e22-9f15-0d07b37f74b9/f0bc4385-1d2c-4d2b-837a-dc4424870427"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 31.75 27.94)
+		(size 38.1 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "404e1f8e-4bd4-49ea-a8a8-5813e29313cb")
+		(property "Sheetname" "XBLW PCF8563"
+			(at 31.75 27.2284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "PCF8563.kicad_sch"
+			(at 31.75 41.2246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SensorForTemp&Rh_V0.3"
+				(path "/a2a21afc-c5f8-4e22-9f15-0d07b37f74b9/f0bc4385-1d2c-4d2b-837a-dc4424870427"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 76.2 71.12)
+		(size 50.8 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "9ddd6b4a-e0ec-45b7-bb8b-9b38e247b762")
+		(property "Sheetname" "CR2450"
+			(at 76.2 70.4084 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "POWER_SUPPLY.kicad_sch"
+			(at 76.2 84.4046 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SensorForTemp&Rh_V0.3"
+				(path "/a2a21afc-c5f8-4e22-9f15-0d07b37f74b9/f0bc4385-1d2c-4d2b-837a-dc4424870427"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 76.2 25.4)
+		(size 50.8 38.1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "a6c5272b-bf07-4a43-ae8f-83741923c359")
+		(property "Sheetname" "Telink TLSR8258"
+			(at 76.2 24.6884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "TLSR8258.kicad_sch"
+			(at 76.2 64.0846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.1588)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SensorForTemp&Rh_V0.3"
+				(path "/a2a21afc-c5f8-4e22-9f15-0d07b37f74b9/f0bc4385-1d2c-4d2b-837a-dc4424870427"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 133.35 48.26)
+		(size 38.1 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "b8f61df2-0075-4d2a-bb8c-7caa34cc88e2")
+		(property "Sheetname" "SMILEWAY COG12864-889_ST7567"
+			(at 133.35 47.5484 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "COG12864-889.kicad_sch"
+			(at 133.35 61.5446 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SensorForTemp&Rh_V0.3"
+				(path "/a2a21afc-c5f8-4e22-9f15-0d07b37f74b9/f0bc4385-1d2c-4d2b-837a-dc4424870427"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 31.75 48.26)
+		(size 38.1 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "ea83b5b3-2c18-4a43-a3a0-04af9b733dbb")
+		(property "Sheetname" "ASAIR AHT20"
+			(at 31.75 47.5484 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.254)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "AHT20.kicad_sch"
+			(at 31.75 61.5446 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SensorForTemp&Rh_V0.3"
+				(path "/a2a21afc-c5f8-4e22-9f15-0d07b37f74b9/f0bc4385-1d2c-4d2b-837a-dc4424870427"
+					(page "10")
+				)
+			)
+		)
+	)
+)

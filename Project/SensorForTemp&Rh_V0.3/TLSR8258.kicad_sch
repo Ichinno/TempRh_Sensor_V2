@@ -1,0 +1,14 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "54fc8ac8-afb7-464b-85b6-aca60d293ef5")
+	(paper "A4")
+	(title_block
+		(title "Microcontroller")
+		(date "2025-10-10")
+		(rev "Yaohui")
+		(company "Zhaohui")
+	)
+	(lib_symbols)
+)
