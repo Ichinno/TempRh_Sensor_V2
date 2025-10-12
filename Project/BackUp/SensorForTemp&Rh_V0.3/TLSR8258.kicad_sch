@@ -1,0 +1,1454 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "54fc8ac8-afb7-464b-85b6-aca60d293ef5")
+	(paper "A3")
+	(title_block
+		(title "Microcontroller")
+		(date "2025-10-10")
+		(rev "Yaohui")
+		(company "Zhaohui")
+	)
+	(lib_symbols
+		(symbol "Device:Antenna_Shield"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "AE"
+				(at -1.905 4.445 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+			)
+			(property "Value" "Antenna_Shield"
+				(at -1.905 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Antenna with extra pin for shielding"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "antenna"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Antenna_Shield_0_1"
+				(arc
+					(start 0 -2.667)
+					(mid -0.8485 -2.1032)
+					(end -0.508 -1.143)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 5.08) (xy 0 -3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.54) (xy 0 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0.508 -1.143)
+					(mid 0.8046 -2.0885)
+					(end 0 -2.667)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.905) (xy 2.54 -1.905)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0.762 -1.905)
+					(radius 0.1778)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 5.08) (xy 0 0) (xy -1.27 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy 2.54 -1.905)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Antenna_Shield_1_1"
+				(pin input line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "Shield"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "MCU_Telink:TLSR8258F512ET48"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at -26.67 41.91 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TLSR8258F512ET48"
+				(at -26.67 39.37 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Package_DFN_QFN:TQFN-48-1EP_7x7mm_P0.5mm_EP5.1x5.1mm_ThermalVias"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://wiki.telink-semi.cn/doc/ds/DS_TLSR8258-E_Datasheet%20for%20Telink%20BLE+IEEE802.15.4%20Multi-Standard%20Wireless%20SoC%20TLSR8258.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "The TLSR8258 can be applied to IoT (Internet of Things) and HID (Human Interface Devices) applications, such as BLE smart devices, BLE mesh devices, 6LoWPAN home automation devices, 2.4GHz IEEE 802.15.4, RF4CE remote control /set-top box, and Zigbee systems."
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "Telink TLSR8258 MCU Wireless RF 2.4G BLE Mesh"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "TLSR8258F512ET48_0_1"
+				(rectangle
+					(start -38.1 -38.1)
+					(end 38.1 38.1)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TLSR8258F512ET48_1_0"
+				(pin bidirectional line
+					(at -40.64 -6.35 0)
+					(length 2.54)
+					(name "SWS/URTS/PA7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -40.64 -8.89 0)
+					(length 2.54)
+					(name "PWM3/URX/ATSEL1/PB0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -40.64 -11.43 0)
+					(length 2.54)
+					(name "PWM4/UTX/ATSEL2/PB1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -40.64 -13.97 0)
+					(length 2.54)
+					(name "DVSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -40.64 -13.97 0)
+					(length 2.54)
+					(hide yes)
+					(name "E-PAD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "49"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -13.97 40.64 270)
+					(length 2.54)
+					(name "CN/URX/ATSEL0/PD6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "48"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -13.97 -40.64 90)
+					(length 2.54)
+					(name "VDD1V"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -11.43 40.64 270)
+					(length 2.54)
+					(name "PWM0/PWM0N/PD5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "47"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -11.43 -40.64 90)
+					(length 2.54)
+					(name "DVSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -8.89 40.64 270)
+					(length 2.54)
+					(name "SWM/I2SSDO/PWM2N/PD4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "46"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -8.89 -40.64 90)
+					(length 2.54)
+					(name "VDD_IO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -6.35 40.64 270)
+					(length 2.54)
+					(name "PWM1N/I2SSDI/7816_TRX(UART_TX)/PD3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "45"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -6.35 -40.64 90)
+					(length 2.54)
+					(name "VDCDC_SW"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -3.81 40.64 270)
+					(length 2.54)
+					(name "SPICN/I2SLR/PWM3/PD2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "44"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -3.81 -40.64 90)
+					(length 2.54)
+					(name "VDCDC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -1.27 40.64 270)
+					(length 2.54)
+					(name "TXCYC2PA/UCTS/PD1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "43"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at -1.27 -40.64 90)
+					(length 2.54)
+					(name "VDD1V2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 1.27 40.64 270)
+					(length 2.54)
+					(name "RXCYC2LNA/7816_TRX(UART_TX)/PD0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "42"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 1.27 -40.64 90)
+					(length 2.54)
+					(name "VDD_F"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 40.64 270)
+					(length 2.54)
+					(name "XC2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "41"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 3.81 -40.64 90)
+					(length 2.54)
+					(name "PWM5/UCTS/RXCYC2LNA/PB2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 6.35 40.64 270)
+					(length 2.54)
+					(name "XC1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "40"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 6.35 -40.64 90)
+					(length 2.54)
+					(name "PWM0N/URTS/TXCYC2PA/PB3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 8.89 40.64 270)
+					(length 2.54)
+					(name "AVDD1V2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "39"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 8.89 -40.64 90)
+					(length 2.54)
+					(name "SDMP0/PWM4/PB4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 11.43 40.64 270)
+					(length 2.54)
+					(name "ANT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "38"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 11.43 -40.64 90)
+					(length 2.54)
+					(name "SDMN0/PWM5/PB5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 13.97 40.64 270)
+					(length 2.54)
+					(name "VANT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "37"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 13.97 -40.64 90)
+					(length 2.54)
+					(name "SDMP1/SPIDI/URTS/PB6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 40.64 13.97 180)
+					(length 2.54)
+					(name "RESETB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "36"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 40.64 11.43 180)
+					(length 2.54)
+					(name "TXCYC2PA/ATSEL2/PWM5N/PC7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "35"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 40.64 8.89 180)
+					(length 2.54)
+					(name "RXCYC2LNA/ATSEL1/PWM4N/PC6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "34"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 40.64 6.35 180)
+					(length 2.54)
+					(name "PWM3N/URX/ATSEL0/PC5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "33"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 40.64 3.81 180)
+					(length 2.54)
+					(name "PWM2/UCTS/PWM0N/PC4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "32"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 40.64 1.27 180)
+					(length 2.54)
+					(name "PWM1/URX/I2CSCK/XC32KI/PGAN1/PC3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "31"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 40.64 -1.27 180)
+					(length 2.54)
+					(name "PWM0/7816_TRX(UART_TX)/I2CSDA/XC32KO/PGAP1/PC2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "30"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 40.64 -3.81 180)
+					(length 2.54)
+					(name "I2CSCK/PWM1N/PWM0/PGAN0/PC1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "29"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 40.64 -6.35 180)
+					(length 2.54)
+					(name "I2CSDA/PWM4N/URTS/PGAP0/PC0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "28"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 40.64 -8.89 180)
+					(length 2.54)
+					(name "VDDIO_AMS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "27"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 40.64 -11.43 180)
+					(length 2.54)
+					(name "VDD3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "26"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 40.64 -13.97 180)
+					(length 2.54)
+					(name "SDMN1/SPIDO/URX/PB7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "TLSR8258F512ET48_1_1"
+				(pin bidirectional line
+					(at -40.64 13.97 0)
+					(length 2.54)
+					(name "SPICK/I2SBCK/7816_TRX_(UART_TX)/PD7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -40.64 11.43 0)
+					(length 2.54)
+					(name "DMICDI/PWM0_N/U_RX/PA0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -40.64 8.89 0)
+					(length 2.54)
+					(name "DMICCLK/7816_CLK/I2SCLK/PA1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -40.64 6.35 0)
+					(length 2.54)
+					(name "DO/UTX/PWM0/PA2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -40.64 3.81 0)
+					(length 2.54)
+					(name "DI/UCTS/PWM1/PA3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -40.64 1.27 0)
+					(length 2.54)
+					(name "CK/URTS/PWM2/PA4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -40.64 -1.27 0)
+					(length 2.54)
+					(name "DM/PA5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -40.64 -3.81 0)
+					(length 2.54)
+					(name "DP(SWS)/PA6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(symbol
+		(lib_id "MCU_Telink:TLSR8258F512ET48")
+		(at 152.4 127 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "08a135d6-d784-4182-9a93-eff163df9482")
+		(property "Reference" "U1"
+			(at 124.46 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TLSR8258F512ET48"
+			(at 124.46 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_DFN_QFN:TQFN-48-1EP_7x7mm_P0.5mm_EP5.1x5.1mm_ThermalVias"
+			(at 152.4 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://wiki.telink-semi.cn/doc/ds/DS_TLSR8258-E_Datasheet%20for%20Telink%20BLE+IEEE802.15.4%20Multi-Standard%20Wireless%20SoC%20TLSR8258.pdf"
+			(at 152.4 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "The TLSR8258 can be applied to IoT (Internet of Things) and HID (Human Interface Devices) applications, such as BLE smart devices, BLE mesh devices, 6LoWPAN home automation devices, 2.4GHz IEEE 802.15.4, RF4CE remote control /set-top box, and Zigbee systems."
+			(at 152.4 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "43"
+			(uuid "7c4dab13-52ff-4b7f-ab53-4a9cdc9960dc")
+		)
+		(pin "38"
+			(uuid "779dac1c-9068-4e78-b0af-2f66f4ef389c")
+		)
+		(pin "42"
+			(uuid "2844cfc6-bc6f-4f23-a632-8f40669845a8")
+		)
+		(pin "24"
+			(uuid "91ffb93e-25d0-4d6f-b07f-b10554fc3415")
+		)
+		(pin "48"
+			(uuid "faf07af3-8527-4429-a9e1-338170fe8943")
+		)
+		(pin "12"
+			(uuid "a9dc1084-3c3b-4311-b484-b15006782f62")
+		)
+		(pin "13"
+			(uuid "802e98f9-fbdb-47a3-9801-7c736bf3ee04")
+		)
+		(pin "46"
+			(uuid "fcd11625-849a-4154-a112-1c1ad7b33f19")
+		)
+		(pin "15"
+			(uuid "27d4b5dc-8a1b-4c93-b5da-1f80a6268f6f")
+		)
+		(pin "14"
+			(uuid "1c453ce2-c2e7-4f5f-96f5-edb91e989539")
+		)
+		(pin "19"
+			(uuid "4c1cd847-741b-473c-b681-10da90e516cf")
+		)
+		(pin "41"
+			(uuid "dfa8257e-3637-4aec-9f00-c025e7e67237")
+		)
+		(pin "20"
+			(uuid "32e7da6a-5109-4ab0-a350-ea4fee8d68c9")
+		)
+		(pin "21"
+			(uuid "f3360c42-4882-498e-b26c-64723d2fd19e")
+		)
+		(pin "47"
+			(uuid "ce744372-d7b9-4dc2-b284-945d2e7cb136")
+		)
+		(pin "9"
+			(uuid "513bc261-d0b5-45fd-a25d-96109e4a033e")
+		)
+		(pin "45"
+			(uuid "4dbd5903-f862-453a-8c2a-71d98159271c")
+		)
+		(pin "16"
+			(uuid "0105b91e-1f7d-46fd-82cd-c5746c8f3ddf")
+		)
+		(pin "17"
+			(uuid "64e05f65-9e2d-45e6-b6f6-ea5cf8c44b7c")
+		)
+		(pin "11"
+			(uuid "ab99d8f9-c648-48b9-b774-342e39386402")
+		)
+		(pin "18"
+			(uuid "80298f16-7be8-42f1-bae8-928d74e819a2")
+		)
+		(pin "44"
+			(uuid "896e6389-1357-44cf-b55c-5b9378317a2a")
+		)
+		(pin "10"
+			(uuid "cb462138-fbc1-4dd1-a018-7f83773e4796")
+		)
+		(pin "40"
+			(uuid "b2967273-fdd2-4f8d-9622-30baa28698b2")
+		)
+		(pin "39"
+			(uuid "0aa1f3d9-5bde-4975-9067-46e46c6d265f")
+		)
+		(pin "22"
+			(uuid "6ffa9e73-8d0f-4564-a0e5-beded2a2838d")
+		)
+		(pin "23"
+			(uuid "de34cee0-de80-4b53-9ca9-bf59c2971eee")
+		)
+		(pin "37"
+			(uuid "d68d9560-7d3a-45db-8577-1912b36a30cb")
+		)
+		(pin "30"
+			(uuid "4e21922e-e954-4509-a481-d603becd6e94")
+		)
+		(pin "35"
+			(uuid "d2bc56b6-b013-48a9-8619-0e7b8daa7d9d")
+		)
+		(pin "8"
+			(uuid "2a93c21b-c82b-4eaf-9e2d-e8bf13bc7281")
+		)
+		(pin "36"
+			(uuid "e630911d-965b-44ca-8108-d93e35684920")
+		)
+		(pin "1"
+			(uuid "00b1cd50-c5d4-47b0-8e17-3a590fb4d8bb")
+		)
+		(pin "33"
+			(uuid "a10bcf39-8c9c-40cd-9638-cbacb1eb6dc4")
+		)
+		(pin "28"
+			(uuid "455dcb36-42d1-477b-8a95-e15d2235c99d")
+		)
+		(pin "27"
+			(uuid "de569369-d828-4961-9833-0452dfcfa316")
+		)
+		(pin "2"
+			(uuid "26c76ea8-fb2c-45df-a81a-8d2dbc7a3425")
+		)
+		(pin "3"
+			(uuid "79c1617b-3c39-495d-a64d-5870e4e26f4b")
+		)
+		(pin "4"
+			(uuid "239d8236-712f-4d91-80a1-d64f469966ce")
+		)
+		(pin "34"
+			(uuid "01f749a3-0863-4597-b718-87a2aab6916c")
+		)
+		(pin "29"
+			(uuid "656e6726-571e-49e4-9a74-f0b5d3d88047")
+		)
+		(pin "26"
+			(uuid "842f1f48-2eee-4217-a41c-22f5e2a6d6cb")
+		)
+		(pin "25"
+			(uuid "2b528fb8-1031-45ac-8fb5-c2327e6094a8")
+		)
+		(pin "5"
+			(uuid "c397e15e-23c2-4d74-9f13-d5ffcbe349fb")
+		)
+		(pin "7"
+			(uuid "7fc3c3b5-de91-4c1e-b5c9-e692733cd8c1")
+		)
+		(pin "32"
+			(uuid "9153d5fe-13b7-462f-b69a-f8dc27d9d75b")
+		)
+		(pin "6"
+			(uuid "f2351eff-64b0-4034-9cb4-9785ac5cf9af")
+		)
+		(pin "31"
+			(uuid "ee2c072e-96b0-4aae-af28-df29a07c0b91")
+		)
+		(pin "49"
+			(uuid "b77b8568-c332-46cc-ac7f-3fbfa5bb2b83")
+		)
+		(instances
+			(project ""
+				(path "/a2a21afc-c5f8-4e22-9f15-0d07b37f74b9/f0bc4385-1d2c-4d2b-837a-dc4424870427/a6c5272b-bf07-4a43-ae8f-83741923c359"
+					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Antenna_Shield")
+		(at 215.9 88.9 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f519ff74-5895-4c63-b6a3-ab8277b83609")
+		(property "Reference" "AE1"
+			(at 219.71 86.9949 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "OA-C07"
+			(at 219.71 89.5349 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "RF_Antenna:HWJELEC_OA-C07_2.45GHz_3.5x1.7x1.2mm"
+			(at 215.9 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://gzhwjdz.com/ProductDetail/5353750.html"
+			(at 215.9 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "HWJELEC, CrossAir SMD, 2.4G, Antenna with extra pin for shielding"
+			(at 215.9 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "43e72ab0-ce9a-4ae8-b0f9-85008c6282ef")
+		)
+		(pin "2"
+			(uuid "ef33dd8e-047c-4679-9d4d-5f55df291fb9")
+		)
+		(instances
+			(project "SensorForTemp&Rh_V0.3"
+				(path "/a2a21afc-c5f8-4e22-9f15-0d07b37f74b9/f0bc4385-1d2c-4d2b-837a-dc4424870427/a6c5272b-bf07-4a43-ae8f-83741923c359"
+					(reference "AE1")
+					(unit 1)
+				)
+			)
+		)
+	)
+)
